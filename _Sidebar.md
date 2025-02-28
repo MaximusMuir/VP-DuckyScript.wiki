@@ -1,8 +1,8 @@
-I do please ask for your help to make this program better as this is not my greates work. 
+Your contribution is much appreciated
 
 Thanks.
 ***
 Contributors:
-> me
+> me (Maximus)
 
 ***
